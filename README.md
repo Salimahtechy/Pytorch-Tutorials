@@ -6,5 +6,5 @@
  - Neural Network
  - MNIST example
 
-## Assignment
+## Assignment 
  - cifar10 dataset image classification
